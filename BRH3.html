@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRH SOLUTIONS | Laptop Sales and Services</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; color: #333; scroll-behavior: smooth; background: #f4f7f6; }
+        header { background: #004aad; color: white; padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+        nav { display: flex; justify-content: space-around; align-items: center; max-width: 1200px; margin: auto; }
+        nav a { color: white; text-decoration: none; font-weight: bold; font-size: 14px; text-transform: uppercase; }
+
+        /* Hero Section */
+        #home { 
+            background: #000; color: white; padding: 140px 20px 80px;
+            display: flex; flex-wrap: wrap; justify-content: space-around; align-items: center;
+        }
+        .hero-text { max-width: 600px; }
+        .hero-text h1 { font-size: 3.5rem; margin: 0; color: #fff; }
+        .hero-text .highlight { color: #00b4d8; font-size: 1.8rem; font-weight: bold; display: block; margin: 10px 0; }
+        .hero-image img { max-width: 400px; border-radius: 20px; filter: drop-shadow(0 0 20px #004aad); }
+
+        /* Shared Section Styles */
+        .section-title { text-align: center; padding-top: 80px; font-size: 2.5rem; color: #004aad; }
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+
+        /* Service Cards & Accordion */
+        .service-card { 
+            background: white; margin-bottom: 15px; border-radius: 10px; overflow: hidden; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); cursor: pointer; transition: 0.3s;
+        }
+        .service-header { 
+            padding: 20px; display: flex; justify-content: space-between; align-items: center;
+            font-size: 1.2rem; font-weight: bold; border-left: 8px solid #004aad;
+        }
+        .service-details { display: none; padding: 20px; background: #f1f8ff; border-top: 1px solid #ddd; line-height: 1.8; }
+        .active-content { display: block; }
+
+        .inner-contact { margin-top: 15px; padding-top: 15px; border-top: 1px dashed #004aad; }
+        .call-btn { background: #004aad; color: white; padding: 8px 15px; text-decoration: none; border-radius: 5px; font-size: 0.9rem; margin-right: 10px; display: inline-block; }
+        .wa-btn { background: #25d366; color: white; padding: 8px 15px; text-decoration: none; border-radius: 5px; font-size: 0.9rem; display: inline-block; }
+
+        /* --- NEW SECTION: Featured Products Styles --- */
+        .featured-products { background: #fff; padding: 20px 20px 60px; border-top: 5px solid #00b4d8; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1100px; margin: 40px auto; }
+        .product-card { 
+            background: #f4f7f6; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+            transition: all 0.3s ease; border: 1px solid #eee;
+        }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
+        .product-img { width: 100%; height: 250px; object-fit: cover; border-bottom: 3px solid #004aad; }
+        .product-info { padding: 25px; text-align: center; }
+        .product-info h3 { color: #004aad; margin-bottom: 10px; font-size: 1.4rem; }
+        .price-btn { background: #e74c3c; color: white; padding: 10px 25px; text-decoration: none; border-radius: 50px; display: inline-block; margin-top: 15px; font-weight: bold; box-shadow: 0 4px 6px rgba(231, 76, 60, 0.3); }
+        /* ------------------------------------------ */
+
+        /* Brands */
+        .brands { background: #f4f7f6; padding: 50px 20px; text-align: center; }
+        .brand-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 40px; }
+        .brand-logo { height: 45px; filter: grayscale(100%); transition: 0.3s; opacity: 0.7; }
+        .brand-logo:hover { filter: grayscale(0%); transform: scale(1.1); opacity: 1; }
+
+        /* Footer & Contact */
+        #contact { background: #111; color: white; padding: 60px 20px; text-align: center; }
+        .gstin { background: #ffd700; color: #000; padding: 5px 15px; border-radius: 5px; font-weight: bold; display: inline-block; }
+        .insta-link { color: #e1306c; text-decoration: none; font-weight: bold; }
+        footer { background: #000; color: #777; text-align: center; padding: 20px; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div style="font-size: 22px;"><strong>BRH SOLUTIONS</strong></div>
+            <div>
+                <a href="#home">Home</a> &nbsp;&nbsp;
+                <a href="#services">Services</a> &nbsp;&nbsp;
+                <a href="#macbooks" style="color:#00b4d8;">Apple Store</a> &nbsp;&nbsp;
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero-text">
+            <h1>BRH SOLUTIONS</h1>
+            <span class="highlight">Premium Laptop Sales & Expert Services</span>
+            <p style="color: #ccc; font-size: 1.1rem;">Sausar's NO.1 Destination for Apple iPhones, MacBooks, Windows Laptops, Sales and Advanced Repairs.</p>
+            <a href="tel:+918358945703" style="background:#25d366; color:white; padding:12px 25px; text-decoration:none; border-radius:50px; font-weight:bold; display:inline-block; margin-top: 20px;">📞 Call Us Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.e4HURl2gL69UM-8iPSScbwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tech Expert Poster">
+        </div>
+    </section>
+
+    <h2 class="section-title" id="services">Our Expert Services</h2>
+    <p style="text-align: center; color: #666;">Click on service for details & instant contact</p>
+
+    <div class="container">
+        <div class="service-card" onclick="toggleService('hardware')">
+            <div class="service-header">🛠 HARDWARE (Apple & Windows) <span>▼</span></div>
+            <div id="hardware" class="service-details">
+                <strong>All Computer Hardware Accessories:</strong>
+                <ul>
+                    <li>Motherboards, Processors & RAM (All Brands)</li>
+                    <li>SSD, HDD & Internal/External Drives</li>
+                    <li>Apple MacBook Genuine Spares</li>
+                    <li>Gaming Cabinets & Power Supplies</li>
+                    <li>Keyboards, Mouse & Monitors</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Hardware</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="service-card" onclick="toggleService('network')">
+            <div class="service-header">🌐 NETWORK SOLUTIONS <span>▼</span></div>
+            <div id="network" class="service-details">
+                <strong>Networking Setup:</strong>
+                <ul>
+                    <li>WiFi Router Setup & Office Networking</li>
+                    <li>LAN Cabling (Cat6) & Troubleshooting</li>
+                    <li>Server Maintenance</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Network</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="service-card" onclick="toggleService('software')">
+            <div class="service-header">💻 SOFTWARE & OS <span>▼</span></div>
+            <div id="software" class="service-details">
+                <strong>Software Services:</strong>
+                <ul>
+                    <li>Windows 10/11 & macOS Installation</li>
+                    <li>MS Office & Professional Software Setup</li>
+                    <li>Data Recovery Services</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Software</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="service-card" onclick="toggleService('repair')">
+            <div class="service-header">🔧 CHIP-LEVEL REPAIR <span>▼</span></div>
+            <div id="repair" class="service-details">
+                <strong>Expert Repairing:</strong>
+                <ul>
+                    <li>Advanced Laptop Chip Level Repair</li>
+                    <li>MacBook Screen & Battery Replacement</li>
+                    <li>Printer & Monitor Repair</li>
+                    <li>Hinge & Body Fabrication</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Repair</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="service-card" onclick="toggleService('security')">
+            <div class="service-header">🛡️ SECURITY SYSTEMS <span>▼</span></div>
+            <div id="security" class="service-details">
+                <strong>Security Solutions:</strong>
+                <ul>
+                    <li>Antivirus (QuickHeal, NetProtector, etc.)</li>
+                    <li>CCTV IP/Analog Camera Installation</li>
+                    <li>Biometric Access Control</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Security</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="service-card" onclick="toggleService('accessories')">
+            <div class="service-header">🔌 ACCESSORIES STORE <span>▼</span></div>
+            <div id="accessories" class="service-details">
+                <strong>Available Accessories:</strong>
+                <ul>
+                    <li>Laptop Chargers & Cooling Pads</li>
+                    <li>HDMI, VGA, DP Converters & Cables</li>
+                    <li>All Printer Cartridges</li>
+                    <li>iPhone Back Covers & Tempered Glass</li>
+                    <li>Power Banks & USB Hubs</li>
+                </ul>
+                <div class="inner-contact">
+                    <a href="tel:+918358945703" class="call-btn">📞 Call for Accessories</a>
+                    <a href="https://wa.me/918358945703" class="wa-btn">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="featured-products" id="macbooks">
+        <h2 class="section-title" style="padding-top: 40px;">New Apple MacBooks Available</h2>
+        <p style="text-align: center; color: #666; font-size: 1.1rem;">Power. Performance. Pro. Get the latest Apple technology at BRH Solutions.</p>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1661963212517-830bbb7d76fc?q=80&w=1374&auto=format&fit=crop" alt="Apple MacBook Air M2" class="product-img">
+                <div class="product-info">
+                    <h3>MacBook Air (M2 Chip)</h3>
+                    <p>Supercharged by M2. Strikingly thin design. All-day battery life. Perfect for work and play.</p>
+                    <a href="tel:+918358945703" class="price-btn">📞 Call for Price</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?q=80&w=1478&auto=format&fit=crop" alt="Apple MacBook Pro M3" class="product-img">
+                <div class="product-info">
+                    <h3>MacBook Pro (M3 Chips)</h3>
+                    <p>Mind-blowing performance. Liquid Retina XDR display. Pro connectivity. The ultimate Pro laptop.</p>
+                    <a href="tel:+918358945703" class="price-btn">📞 Call for Price</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="brands">
+        <h2>Top Brands We Deal In</h2>
+        <div class="brand-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="brand-logo" alt="Apple">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" class="brand-logo" alt="Dell">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Sony_logo.svg" class="brand-logo" alt="Sony">
+            <img src="https://vectorseek.com/wp-content/uploads/2023/09/Hewlett-Packard-HP-Logo-Vector.svg-.png" class="brand-logo" alt="HP">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/ASUS_ROG_logo.svg" class="brand-logo" alt="Asus">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" class="brand-logo" alt="Lenovo">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact BRH Solutions</h2>
+        <p>📍 Beside of Tehsil Office, Sausar, Madhya Pradesh</p>
+        <p>📞 +91 8358945703 | 📧 brhsolutions10@gmail.com</p>
+        <p>📸 Instagram: <a href="https://instagram.com/brh__solutions" class="insta-link" target="_blank">@brh__solutions</a></p>
+        <div class="gstin">GSTIN: 23BVIPA3536P1ZH</div><br>
+        <a href="https://wa.me/918358945703" class="wa-btn" style="margin-top:20px; padding: 12px 30px; font-size: 1rem;">Chat on WhatsApp</a>
+    </section>
+
+    <footer>
+        <p>© 2026 BRH SOLUTIONS. All Rights Reserved. | Sausar's Premium IT Store</p>
+    </footer>
+
+    <script>
+        function toggleService(id) {
+            var allDetails = document.getElementsByClassName('service-details');
+            for (var i = 0; i < allDetails.length; i++) {
+                if(allDetails[i].id !== id) {
+                    allDetails[i].classList.remove('active-content');
+                }
+            }
+            var element = document.getElementById(id);
+            element.classList.toggle('active-content');
+        }
+    </script>
+
+</body>
+</html>
